@@ -4,7 +4,7 @@ description: Query ASO Skill for current Apple App Store search rankings, autoco
 license: MIT
 metadata:
   author: ASO Skill
-  version: "1.8.0"
+  version: "1.8.1"
 ---
 
 # Use ASO Skill
@@ -79,7 +79,7 @@ Use `npx --yes @aso-skill/cli@0.1.6 help` for the complete syntax. For durable i
 - Report the storefront, platform when applicable, observation time from `fetchedAt`, and whether `cache` is `hit`, `refresh`, or `stale` when freshness matters.
 - Search is fresh for one hour and a `stale` search fallback is never older than 24 hours. Autocomplete is fresh for 30 days per storefront and platform. Optional result fields may be absent when app-summary enrichment is throttled.
 - Preserve the API's distinction between difficulty and popularity. Do not combine them into a proprietary score unless the user asks for an explicitly labeled heuristic.
-- For search results, distinguish rank `position` from optional category rank.
+- For search results, distinguish rank `position` from optional category rank. Match apps by `appId` and use `position` for their rank. A result can contain just those fields and `name: ""` when metadata is unavailable.
 - For app lookup, report `missingAppIds` instead of silently dropping requested IDs.
 - Popularity `source` can be `monthly`, `direct`, `related`, `autocomplete`, or `fallback`. `autocomplete` is a conservative 6–10 estimate for a censored low-volume term; it never lowers a stronger score. Identify the source when material and avoid overstating precision.
 - Keep `requestId` available for troubleshooting, but omit it from ordinary prose unless useful.

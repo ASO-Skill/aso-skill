@@ -4,7 +4,7 @@ description: Query ASO Skill for current Apple App Store search rankings, autoco
 license: MIT
 metadata:
   author: ASO Skill
-  version: "1.8.0"
+  version: "1.8.1"
 ---
 
 # Use ASO Skill
@@ -21,7 +21,7 @@ Use the connected ASO Skill MCP tools for current Apple App Store research. ASO 
 
 ## Choose tools
 
-- `search_app_store`: current ranked results and keyword difficulty; one credit.
+- `search_app_store`: current ranked results and keyword difficulty; one credit. Match apps by `appId` and use `position` for their rank. A result can contain just those fields and `name: ""` when metadata is unavailable.
 - `autocomplete_app_store_keywords`: up to ten platform-specific keyword completions; one credit.
 - `get_keyword_popularity`: current keyword popularity and source; one credit.
 - `lookup_app_store_apps`: metadata for 1–10 numeric app IDs; one credit per batch.

@@ -51,7 +51,7 @@ Agent credentials support `data`, `credits`, and `checkout` scopes. Default to `
 - `storefront`: optional two-letter country code, default `US`, normalized to uppercase.
 - `platform`: optional; `iphone`, `ipad`, `mac`, `appletv`, `watch`, or `vision`. Default `iphone`.
 
-The response contains the normalized request, `difficulty` from 0–100, `resultCount`, ordered `results`, `cache`, `fetchedAt`, and `requestId`. Each result always has `position`, `appId`, and `name`; it can also include subtitle, developer, rating, rating count, category information, URL, and icon.
+The response contains the normalized request, `difficulty` from 0–100, `resultCount`, ordered `results`, `cache`, `fetchedAt`, and `requestId`. Each result always has `position`, `appId`, and `name`; it can also include subtitle, developer, rating, rating count, category information, URL, and icon. Match apps by `appId` and use `position` for their rank. A result can contain just those fields and `name: ""` when metadata is unavailable.
 
 ### Autocomplete
 

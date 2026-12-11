@@ -16,7 +16,7 @@ test("skill metadata and browser-auth instructions are complete", async () => {
   assert.match(skill, /https:\/\/api\.asoskill\.com\/mcp/);
   assert.match(skill, /search_app_store/);
   assert.match(skill, /list_credit_packs/);
-  assert.match(skill, /version: "1\.8\.0"/);
+  assert.match(skill, /version: "1\.8\.1"/);
   assert.match(skill, /autocomplete_app_store_keywords/);
   assert.match(skill, /never older than 24 hours/);
   assert.match(skill, /Do not ask the user to paste a key or create `\.env`/);
@@ -42,7 +42,7 @@ test("portable Agent Plugin manifests use the hosted OAuth MCP server", async ()
   const plugin = JSON.parse(await readFile(join(root, "plugin.json"), "utf8"));
   assert.equal(plugin.$schema, "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json");
   assert.equal(plugin.name, "aso-skill");
-  assert.equal(plugin.version, "1.8.0");
+  assert.equal(plugin.version, "1.8.1");
 
   const mcp = JSON.parse(await readFile(join(root, "mcp.json"), "utf8"));
   assert.equal(mcp.$schema, "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json");

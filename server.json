@@ -3,7 +3,7 @@
   "name": "com.asoskill/aso-skill",
   "title": "ASO Skill",
   "description": "Current App Store rankings, autocomplete, keyword metrics, app metadata, and credit balances for AI agents.",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "websiteUrl": "https://www.asoskill.com/mcp",
   "icons": [
     {
